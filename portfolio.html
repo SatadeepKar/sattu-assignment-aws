@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Satadeep Kar – Portfolio</title>
+    <style>
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 20px;
+        color: #333;
+        line-height: 1.6;
+        background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        min-height: 100vh;
+      }
+
+      .header {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+        margin-bottom: 20px;
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      }
+      .header img {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        object-fit: cover;
+        flex-shrink: 0;
+        border: 3px solid #007bff;
+      }
+
+      h1 {
+        margin-bottom: 8px;
+        color: #007bff;
+        font-size: 2.5em;
+      }
+      h2 {
+        margin-top: 40px;
+        border-bottom: 2px solid #007bff;
+        padding-bottom: 8px;
+        color: #007bff;
+        font-size: 1.8em;
+      }
+      h3 {
+        margin-bottom: 8px;
+        color: #333;
+        font-size: 1.4em;
+      }
+
+      a {
+        color: #007bff;
+        text-decoration: none;
+        transition: color 0.3s;
+      }
+      a:hover {
+        color: #0056b3;
+        text-decoration: underline;
+      }
+
+      ul {
+        padding-left: 20px;
+      }
+      ul li {
+        margin: 4px 0;
+      }
+
+      .project {
+        margin-bottom: 30px;
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s;
+      }
+      .project:hover {
+        transform: translateY(-5px);
+      }
+      .project p {
+        margin: 8px 0;
+        color: #555;
+      }
+      .project small {
+        color: #888;
+        font-style: italic;
+      }
+
+      .interests {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      .interests span {
+        background: #007bff;
+        color: white;
+        border-radius: 20px;
+        padding: 6px 12px;
+        font-size: 0.9em;
+        transition: background 0.3s;
+      }
+      .interests span:hover {
+        background: #0056b3;
+      }
+
+      footer {
+        margin-top: 50px;
+        font-size: 0.9em;
+        color: #666;
+        border-top: 1px solid #ddd;
+        padding-top: 20px;
+        text-align: center;
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      }
+
+      nav {
+        background: #007bff;
+        padding: 10px;
+        text-align: center;
+        border-radius: 10px;
+        margin-bottom: 20px;
+      }
+      nav a {
+        color: white;
+        margin: 0 15px;
+        text-decoration: none;
+        font-weight: bold;
+      }
+      nav a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#interests">Interests</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header">
+      <img src="profile.jpg" alt="Satadeep Kar" />
+      <div>
+        <h1>Satadeep Kar</h1>
+        <p>
+          Full Stack Developer &nbsp;|&nbsp; B.Tech CSE @ Lovely Professional
+          University
+        </p>
+        <p>
+          <a href="https://github.com/SatadeepKar" target="_blank">GitHub</a>
+          &nbsp;·&nbsp;
+          <a href="https://linkedin.com/in/satadeep-Kar" target="_blank"
+            >LinkedIn</a
+          >
+        </p>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <h2 id="about">About</h2>
+    <p>
+      Hey! I'm a Computer Science student at LPU with a passion for building
+      full-stack web applications. I enjoy solving real-world problems through
+      code and love working with React, Node.js, and cloud technologies.
+    </p>
+
+    <!-- SKILLS -->
+    <h2 id="skills">Skills</h2>
+    <p><strong>Languages:</strong> C++, Java, Python, JavaScript, PHP</p>
+    <p><strong>Web:</strong> React.js, Node.js, Express, MongoDB, HTML, CSS</p>
+    <p><strong>Tools:</strong> AWS, Docker, Git, Linux, Postman</p>
+
+    <!-- PROJECTS -->
+    <h2 id="projects">Projects</h2>
+
+    <div class="project">
+      <h3>Synergasia</h3>
+      <p>
+        A collaborative real-time whiteboard and workspace platform for teams.
+      </p>
+      <p><strong>Tech Stack:</strong> React, Node.js, Socket.io, MongoDB</p>
+    </div>
+
+    <div class="project">
+      <h3>Chatty</h3>
+      <p>Real-time chat app with rooms, private messaging, and a clean UI.</p>
+      <p><strong>Tech Stack:</strong> React, Node.js, Express, Socket.io</p>
+    </div>
+
+    <div class="project">
+      <h3>PetCare</h3>
+      <p>Pet management and vet appointment booking for owners and clinics.</p>
+      <p><strong>Tech Stack:</strong> React, Node.js, MongoDB, Express</p>
+    </div>
+
+    <div class="project">
+      <h3>AI Resume Bot</h3>
+      <p>
+        Telegram bot that analyzes resumes, gives ATS scores, and generates
+        optimized versions.
+      </p>
+      <p><strong>Tech Stack:</strong> Python, Telegram API, AI/ML libraries</p>
+    </div>
+
+    <!-- INTERESTS -->
+    <h2 id="interests">Interests</h2>
+    <div class="interests">
+      <span>⚽ Football</span>
+      <span>🎮 Gaming</span>
+      <span>🎵 Music</span>
+      <span>🤖 AI & ML</span>
+      <span>☁️ Cloud</span>
+      <span>🌐 Open Source</span>
+      <span>🔐 Cybersecurity</span>
+      <span>📖 Tech Blogs</span>
+    </div>
+
+    <!-- CONTACT -->
+    <h2 id="contact">Contact</h2>
+    <p>Feel free to reach out for collaborations or opportunities!</p>
+    <p>
+      <strong>Email:</strong>
+      <a href="mailto:satadeepkar@gmail.com">satadeepkar@gmail.com</a>
+    </p>
+    <p><strong>Phone:</strong> +91 99035-31930</p>
+    <p><strong>Location:</strong> Punjab, India</p>
+
+    <footer>Satadeep Kar &copy; 2026</footer>
+  </body>
+</html>
